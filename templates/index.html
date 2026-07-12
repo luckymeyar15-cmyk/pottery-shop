@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clay & Earth</title>
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="{{ url_for('static',
+    filename='css/style.css') }}">
+
+</head>
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav>
+
+        <h2>Clay & Earth</h2>
+
+        <ul>
+
+            <li><a href="#home">Home</a></li>
+
+            <li><a href="#about">About</a></li>
+
+            <li><a href="#products">Products</a></li>
+
+            <li>🛒 <span id="cart-count">0</span></li>
+
+            <li><a href="#contact">Contact</a></li>
+
+        </ul>
+
+    </nav>
+
+
+    <!-- HERO -->
+
+    <section id="home">
+
+        <h1>Handcrafted Pottery</h1>
+
+        <p>
+            Timeless ceramic pieces inspired by nature.
+        </p>
+
+        <button>
+            Shop Collection
+        </button>
+
+    </section>
+
+
+    <!-- ABOUT -->
+
+    <section id="about">
+
+        <h2>About Us</h2>
+
+        <p>
+
+            We create handmade pottery pieces that combine
+            elegance, tradition and craftsmanship. embracing the beauty of imperfection, our ceramics are
+
+        </p>
+
+    </section>
+
+
+    <!-- PRODUCTS -->
+
+    <section id="products">
+
+        <h2>Our Collection</h2>
+
+        <div class="products-container">
+
+            <!-- COPY THIS CARD 12 TIMES -->
+
+            <div class="products-container">
+
+    <div class="card">
+        <img src="{{ url_for('static', filename='images/item 1.jpg') }}">
+        <h3>Icy Glossy 6pcs Bowl collection</h3>
+        <p>25000DA</p>
+        <button onclick="addCart()">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="{{ url_for('static', filename='images/item 2.jpg') }}">
+        <h3>Earthy 12pcs Spoon collection</h3>
+        <p>5000DA</p>
+        <button onclick="addCart()">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="{{ url_for('static', filename='images/item 3.jpg') }}">
+        <h3>Nebulous 5pcs plates</h3>
+        <p>30000DA</p>
+        <button onclick="addCart()">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="{{ url_for('static', filename='images/item 4.jpg') }}">
+        <h3>Fungy Whimsy mug</h3>
+        <p>6000DA</p>
+        <button onclick="addCart()">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="{{ url_for('static', filename='images/item 5.jpg') }}">
+        <h3>Solaris Mug</h3>
+        <p>6000DA</p>
+        <button onclick="addCart()">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="{{ url_for('static', filename='images/item 6.jpg') }}">
+        <h3>Earthy Wheel plate</h3>
+        <p>28000DA</p>
+        <button onclick="addCart()">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="{{ url_for('static', filename='images/item 7.jpg') }}">
+        <h3>Green Grove Spiral Vase</h3>
+        <p>52000DA</p>
+        <button onclick="addCart()">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="{{ url_for('static', filename='images/item 8.jpg') }}">
+        <h3>Mini Fairy Mugs 6pcs</h3>
+        <p>2000DA</p>
+        <button onclick="addCart()">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="{{ url_for('static', filename='images/item 9.jpg') }}">
+        <h3>Oriental Flaura Mug</h3>
+        <p>4000DA</p>
+        <button onclick="addCart()">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="{{ url_for('static', filename='images/item 10.jpg') }}">
+        <h3>Geranium Green Plate</h3>
+        <p>4000DA</p>
+        <button onclick="addCart()">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="{{ url_for('static', filename='images/item 11.jpg') }}">
+        <h3>Lucid Spiral Spoon Holder</h3>
+        <p>2000DA</p>
+        <button onclick="addCart()">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="{{ url_for('static', filename='images/item 12.jpg') }}">
+        <h3>Whimsey Random Pandents 9pcs</h3>
+        <p>2000DA</p>
+        <button onclick="addCart()">Add to Cart</button>
+    </div>
+
+</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+
+    <section id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Email: pottery@gmail.com</p>
+
+        <p>Phone: +213 xxx xxx xxx</p>
+
+    </section>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>
